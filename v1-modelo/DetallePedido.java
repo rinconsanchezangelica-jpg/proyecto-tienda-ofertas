@@ -27,6 +27,10 @@ public class DetallePedido {
         this.cantidad = cantidad;
         }
     }
+    public static void main (String [] args) {
+        Controller controller = new Controller();
+        controller.start();
+    }
 
     public Producto getProducto () {
         return this.producto;
