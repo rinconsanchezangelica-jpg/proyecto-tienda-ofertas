@@ -48,4 +48,27 @@ public class CatalogoProductos {
     public int size() {
         return productos.size();
     }
+
+    public static CatalogoProductos crearProductos() {
+
+        CatalogoProductos productos = new CatalogoProductos();
+
+        productos.agregar(new Producto("Audífonos Bluetooth", "TechStore", 85000, 15, 20));
+        productos.agregar(new Producto("Teclado mecánico", "GamerZone", 150000, 10, 12));
+        productos.agregar(new Producto("Mouse inalámbrico", "TechStore", 65000, 20, 30));
+        productos.agregar(new Producto("Monitor 24 pulgadas", "CompuMax", 580000, 5, 8));
+        productos.agregar(new Producto("Micrófono USB", "AudioPro", 120000, 25, 15));
+        productos.agregar(new Producto("Parlante Bluetooth", "AudioPro", 95000, 0, 18));
+        productos.agregar(new Producto("Webcam HD", "CompuMax", 110000, 10, 10));
+        productos.agregar(new Producto("Silla gamer", "GamerZone", 750000, 30, 5));
+        productos.agregar(new Producto("Disco SSD 1TB", "TechStore", 320000, 15, 25));
+        productos.agregar(new Producto("Tablet 10 pulgadas", "ElectroShop", 890000, 12, 7));
+        productos.agregar(new Producto("Cargador USB-C", "ElectroShop", 45000, 5, 40));
+        productos.agregar(new Producto("Control inalámbrico", "GamerZone", 180000, 20, 14));
+        productos.agregar(new Producto("Memoria USB 64GB", "CompuMax", 35000, 10, 50));
+        productos.agregar(new Producto("Impresora multifuncional", "ElectroShop", 420000, 0, 6));
+        productos.agregar(new Producto("Laptop", "TechStore", 2800000, 8, 4));
+
+        return productos;
+    }
 }

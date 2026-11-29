@@ -15,7 +15,7 @@ import java.util.ArrayList;
 public class Pedido
 {
     private String nombre;
-    private ArrayList<DetallePedido> pedido;
+    private ArrayList<Producto> pedido;
 
     public Pedido(String nombre) {
         validarNombre(nombre);
@@ -34,7 +34,7 @@ public class Pedido
 
     private static void validarNombre(String nombre) {
         if (nombre == null || nombre.trim().isEmpty())
-            throw new IllegalArgumentException("El nombre del pedido no puede estar vacio");
+            throw new IllegalArgumentException("El nombre del pedido no puede estar vacío");
     }
 
     /** Agrega una unidad del producto. Lanza excepcion si no hay stock. */

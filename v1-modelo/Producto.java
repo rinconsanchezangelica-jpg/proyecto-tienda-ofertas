@@ -1,3 +1,6 @@
+import com.formdev.flatlaf.FlatLightLaf;
+import javax.swing.*;
+
 /**
  * Representa un producto de una tienda, con su precio, descuento y stock.
  * Cada producto recibe un ID automatico al crearse. Si algun dato es
@@ -8,6 +11,7 @@
  * @version 26/11/2026
  */
 public class Producto {
+
     private static int contador = 0;  
 
     private int id;
