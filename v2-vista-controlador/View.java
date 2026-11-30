@@ -3,8 +3,8 @@ import java.awt.*;
 import java.util.ArrayList;
 
 /**
- * Author: Erick
- * Version: 29/11/26
+ * @author Erick
+ * @version 1.1v
  */
 
 public class View {

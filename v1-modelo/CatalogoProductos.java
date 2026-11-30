@@ -45,6 +45,12 @@ public class CatalogoProductos {
         return new ArrayList<>(productos);   // copia para recorrer los productos del catalogo, para evitar modificaciones 
     }
 
+    public ArrayList<Producto> getCatalogo() {
+        return new ArrayList<>(CatalogoProductos.crearProductos().productos);
+    }
+
+
+
     public int size() {
         return productos.size();
     }

@@ -4,7 +4,6 @@ public final class MenuOptions {
     public static final String PEDIDOS = "PEDIDOS";
     public static final String SALIR = "SALIR";
 
-    public static final String VOLVER = "VOLVER";
 
     //Opciones para Producto
     public static final String VER_PRODUCTOS = "VER_PRODUCTOS";

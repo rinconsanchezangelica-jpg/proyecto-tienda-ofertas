@@ -35,8 +35,8 @@ public class Producto {
                 throw new IllegalArgumentException("El stock no puede ser negativo");
 
             this.id = ++contador;
-            this.nombre = nombre.trim();
-            this.tienda = tienda.trim();
+            this.nombre = nombre.trim().toUpperCase();
+            this.tienda = tienda.trim().toUpperCase();
             this.precioNormal = precioNormal;
             this.descuento = descuento;
             this.stock = stock;
@@ -44,14 +44,19 @@ public class Producto {
 
     public int getId() { 
         return id; }
+
     public String getNombre() { 
         return nombre; }
+
     public String getTienda() { 
         return tienda; }
+
     public double getPrecioNormal() { 
         return precioNormal; }
+
     public int getDescuento() { 
         return descuento; }
+
     public int getStock() { 
         return stock; }
 
