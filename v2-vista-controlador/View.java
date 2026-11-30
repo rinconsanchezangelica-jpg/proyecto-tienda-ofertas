@@ -93,12 +93,13 @@ public class View {
         String [] options = {
                 "Quitar Producto del Carrito",
                 "Vaciar Carrito",
+                "Ver Carrito",
                 "Salir"
         };
 
         String selection = (String) JOptionPane.showInputDialog(null,
                 "Selecciona una opcion: ",
-                "Tienda de Ofertas - Menu Productos",
+                "Tienda de Ofertas - Menu Carrito",
                 JOptionPane.QUESTION_MESSAGE,
                 null,
                 options,
@@ -116,12 +117,17 @@ public class View {
             return MenuOptions.VACIAR_CARRITO;
         }
 
+        if (selection.equals(options[2])) {
+            return MenuOptions.VER_CARRITO;
+        }
+
 
         throw new IllegalArgumentException("Opcion Desconocida del Menu: " + selection);
     }
     public String showPedidosMenu() {
         String [] options = {
                 "Ver Pedidos",
+                "Hacer Pedido",
                 "Salir"
         };
 
@@ -139,6 +145,10 @@ public class View {
 
         if (selection.equals(options[0])) {
             return MenuOptions.VER_PEDIDOS;
+        }
+
+        if (selection.equals(options[1])) {
+            return MenuOptions.HACER_PEDIDO;
         }
 
 

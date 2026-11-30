@@ -13,10 +13,11 @@ public final class MenuOptions {
     //Opciones para Carrito
     public static final String QUITAR_CARRITO = "QUITAR_CARRITO";
     public static final String VACIAR_CARRITO = "VACIAR_CARRITO";
-
+    public static final String VER_CARRITO  =  "VER_CARRITO";
+    
     //Opciones para Pedido
     public static final String VER_PEDIDOS = "VER_PEDIDOS";
-
+    public static final String HACER_PEDIDO  = "HACER_PEDIDO";
 
 
 

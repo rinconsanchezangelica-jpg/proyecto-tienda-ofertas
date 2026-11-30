@@ -1,4 +1,4 @@
-import com.formdev.flatlaf.FlatLightLaf;
+
 import javax.swing.*;
 
 /**
@@ -76,6 +76,11 @@ public class Producto {
         if (stock == 0)
             throw new IllegalStateException("Sin stock: " + nombre);
         stock--;
+    }
+    public void descontarStock(int n) {
+        if (stock < n)
+            throw new IllegalStateException("Sin stock: " + nombre);
+        stock=stock-n;
     }
 
     public void devolverStock() {
