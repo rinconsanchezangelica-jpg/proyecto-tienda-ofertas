@@ -180,7 +180,7 @@ public class Controller {
     }    
 
     public void mostrarProductos () {
-
+        System.out.println(productosCreados);
         if (!productosCreados) {
             catalogo = CatalogoProductos.crearProductos();
             productosCreados = true;

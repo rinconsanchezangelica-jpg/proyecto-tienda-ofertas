@@ -46,7 +46,7 @@ public class CatalogoProductos {
     }
 
     public ArrayList<Producto> getCatalogo() {
-        return new ArrayList<>(CatalogoProductos.crearProductos().productos);
+        return productos;
     }
 
 
